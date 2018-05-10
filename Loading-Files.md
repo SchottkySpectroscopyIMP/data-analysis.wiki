@@ -42,7 +42,7 @@ extract_wv()
 - **returns**:
     + `None`\
         The parsed meta-data are stored as class attributes.
-        Some frequently referred ones can be `ref_level`, `center_frequency`, `span`, and `sampling_rate`.
+        Some frequently referred ones can be `ref_level` [dBm], `center_frequency` [Hz], `span` [Hz], and `sampling_rate` [Hz].
 
 ### `extract_tiq`
 ```python
@@ -55,7 +55,7 @@ extract_tiq()
 - **returns**:
     + `None`\
         The parsed meta-data are stored as class attributes.
-        Some frequently referred ones can be `ref_level`, `center_frequency`, `span`, and `sampling_rate`.
+        Some frequently referred ones can be `ref_level` [dBm], `center_frequency` [Hz], `span` [Hz], and `sampling_rate` [Hz].
 
 ### `display`
 ```python
@@ -91,9 +91,9 @@ load(size, offset, decimating_factor=1, draw=False)
         If True, also plot the loaded IQ pairs.
 - **returns**:
     + `times`: _numpy array_\
-        A real array of time stamps.
+        A real array of time stamps in units of second.
     + `data`: _numpy array_\
-        A complex array of data sequences.
+        A complex array of data sequences in units of volt.
 
 ### `draw`
 ```python
@@ -124,6 +124,6 @@ diagnosis(n_point=None, draw=True)
         If True, also plot the data in the file.
 - **returns**:
     + `times`: _numpy array_, _optional_\
-        If `n_point` is None or positive, return a real array of time stamps.
+        If `n_point` is None or positive, return a real array of time stamps in units of second.
     + `data`: _numpy array_, _optional_\
-        If `n_point` is None or positive, return a complex array of data sequences.
+        If `n_point` is None or positive, return a complex array of data sequences in units of volt.
