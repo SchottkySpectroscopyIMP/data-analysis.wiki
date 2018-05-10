@@ -7,8 +7,8 @@ The digital Schottky signal can thus be re-constructed from the combined informa
 
 ### Table of Contents
 - [Class Structure](#class-structure)
-    + [`extract_wv`](#extract-wv)
-    + [`extract_tiq`](#extract-tiq)
+    + [`extract_wv`](#extract_wv)
+    + [`extract_tiq`](#extract_tiq)
     + [`display`](#display)
     + [`load`](#load)
     + [`draw`](#draw)
