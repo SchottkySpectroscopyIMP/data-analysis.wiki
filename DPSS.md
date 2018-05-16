@@ -39,7 +39,7 @@ gen_sequences(eigenvalue)
 > The polarities of the sequences follow the Slepian convention.
 
 - **arguments**:
-    + `eigenvalue`: _bool_, _default False_\
+    + `eigenvalue`: _bool_\
         If True, also generate the corresponding eigenvalues.
 - **returns**:
     + `None`\
