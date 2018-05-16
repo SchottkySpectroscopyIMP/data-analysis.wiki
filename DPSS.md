@@ -73,12 +73,13 @@ plot_sequences():
 
 ### `plot_spectra`
 ```python
-plot_spectra():
+plot_spectra(spectra):
 ```
 > Plot the DPSSs in the frequency domain.
 
 - **arguments**:
-    + `None`
+    + `spectra`: _numpy array_\
+        Fourier transforms of the sequences.
 - **returns**:
     + `None`
 
