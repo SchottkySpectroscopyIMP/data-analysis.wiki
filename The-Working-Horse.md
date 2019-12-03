@@ -76,7 +76,7 @@ fft_1d(window_length=1000, n_offset=0, padding_ratio=0, window=None, beta=None)
         Only if the kaiser window is specified, a complementary argument `beta` is also expected to define the window shape.
 - **returns**:
     + `frequencies`: _1d numpy array_\
-        A real array of uniformly distanced frequency grids in units of hertz.
+        A real array of uniformly distanced frequency grids in units of kHz.
         It is calculated based on the sampling rate, ranged between the negative Nyquist frequency and the positive one, and sorted in an ascending order.
         If the frame length is odd, the 0 frequency is in the middle of the array; if even, the negative Nyquist frequency is in the beginning.
     + `spectrum`: _1d numpy array_\
@@ -302,7 +302,7 @@ fft_2d(window_length=1000, n_frame=100, n_offset=0, padding_ratio=0, window=None
         Only if the kaiser window is specified, a complementary argument `beta` is also expected to define the window shape.
 - **returns**:
     + `frequencies`: _1d numpy array_\
-        A real array of uniformly distanced frequency grids in units of hertz.
+        A real array of uniformly distanced frequency grids in units of kHz.
         It is calculated based on the sampling rate, ranged between the negative Nyquist frequency and the positive one, and sorted in an ascending order.
         The length of the `frequencies` is one point longer than the frame length, such that the `frequencies` delimits the `spectrogram` in frequency.
         If the frame length is odd, the negative Nyquist frequency is in the beginning of the array; if even, the negative Nyquist frequency is the mean of the beginning two elements in the array.
